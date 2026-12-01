@@ -31,42 +31,10 @@
     {
       "scraped_at_ist": "2026-11-29 15:51:56",
       "city": "Chennai",
-      "forecast_date_utc": "2026-11-30 11:00:00",
-      "imd_silam_forecast_aqi": "98",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Satisfactory"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Chennai",
-      "forecast_date_utc": "2026-12-01 11:00:00",
-      "imd_silam_forecast_aqi": "48",
-      "dominating_pollutant": "SO2",
-      "aqi_category_derived": "Good"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Chennai",
       "forecast_date_utc": "2026-12-02 11:00:00",
       "imd_silam_forecast_aqi": "70",
       "dominating_pollutant": "O3",
       "aqi_category_derived": "Satisfactory"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Delhi",
-      "forecast_date_utc": "2026-11-30 11:00:00",
-      "imd_silam_forecast_aqi": "648",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Severe"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Delhi",
-      "forecast_date_utc": "2026-12-01 11:00:00",
-      "imd_silam_forecast_aqi": "412",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Severe"
     },
     {
       "scraped_at_ist": "2026-11-29 15:51:56",
@@ -79,22 +47,6 @@
     {
       "scraped_at_ist": "2026-11-29 15:51:56",
       "city": "Hyderabad",
-      "forecast_date_utc": "2026-11-30 11:00:00",
-      "imd_silam_forecast_aqi": "361",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Very Poor"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Hyderabad",
-      "forecast_date_utc": "2026-12-01 11:00:00",
-      "imd_silam_forecast_aqi": "186",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Moderate"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Hyderabad",
       "forecast_date_utc": "2026-12-02 11:00:00",
       "imd_silam_forecast_aqi": "129",
       "dominating_pollutant": "PM2_5",
@@ -103,42 +55,10 @@
     {
       "scraped_at_ist": "2026-11-29 15:51:56",
       "city": "Kolkata",
-      "forecast_date_utc": "2026-11-30 11:00:00",
-      "imd_silam_forecast_aqi": "385",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Very Poor"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Kolkata",
-      "forecast_date_utc": "2026-12-01 11:00:00",
-      "imd_silam_forecast_aqi": "435",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Severe"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Kolkata",
       "forecast_date_utc": "2026-12-02 11:00:00",
       "imd_silam_forecast_aqi": "485",
       "dominating_pollutant": "PM2_5",
       "aqi_category_derived": "Severe"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Mumbai",
-      "forecast_date_utc": "2026-11-30 11:00:00",
-      "imd_silam_forecast_aqi": "342",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Very Poor"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Mumbai",
-      "forecast_date_utc": "2026-12-01 11:00:00",
-      "imd_silam_forecast_aqi": "321",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Very Poor"
     },
     {
       "scraped_at_ist": "2026-11-29 15:51:56",
