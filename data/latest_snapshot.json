@@ -2,16 +2,19 @@
   "note": "IMD SILAM model forecasts, not observed AQI. Categories are derived by this script from CPCB breakpoints.",
   "cities": {
     "Delhi": {
-      "status": "ok",
-      "newest_forecast_hour": "2026-12-02 11:00:00"
+      "status": "stale",
+      "newest_forecast_hour": "2026-12-02 11:00:00",
+      "message": "IMD's page has not been updated; data not saved"
     },
     "Mumbai": {
-      "status": "ok",
-      "newest_forecast_hour": "2026-12-02 11:00:00"
+      "status": "stale",
+      "newest_forecast_hour": "2026-12-02 11:00:00",
+      "message": "IMD's page has not been updated; data not saved"
     },
     "Hyderabad": {
-      "status": "ok",
-      "newest_forecast_hour": "2026-12-02 11:00:00"
+      "status": "stale",
+      "newest_forecast_hour": "2026-12-02 11:00:00",
+      "message": "IMD's page has not been updated; data not saved"
     },
     "Bengaluru": {
       "status": "stale",
@@ -19,54 +22,15 @@
       "message": "IMD's page has not been updated; data not saved"
     },
     "Kolkata": {
-      "status": "ok",
-      "newest_forecast_hour": "2026-12-02 11:00:00"
+      "status": "stale",
+      "newest_forecast_hour": "2026-12-02 11:00:00",
+      "message": "IMD's page has not been updated; data not saved"
     },
     "Chennai": {
-      "status": "ok",
-      "newest_forecast_hour": "2026-12-02 11:00:00"
+      "status": "stale",
+      "newest_forecast_hour": "2026-12-02 11:00:00",
+      "message": "IMD's page has not been updated; data not saved"
     }
   },
-  "upcoming_daily_forecasts": [
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Chennai",
-      "forecast_date_utc": "2026-12-02 11:00:00",
-      "imd_silam_forecast_aqi": "70",
-      "dominating_pollutant": "O3",
-      "aqi_category_derived": "Satisfactory"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Delhi",
-      "forecast_date_utc": "2026-12-02 11:00:00",
-      "imd_silam_forecast_aqi": "479",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Severe"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Hyderabad",
-      "forecast_date_utc": "2026-12-02 11:00:00",
-      "imd_silam_forecast_aqi": "129",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Moderate"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Kolkata",
-      "forecast_date_utc": "2026-12-02 11:00:00",
-      "imd_silam_forecast_aqi": "485",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Severe"
-    },
-    {
-      "scraped_at_ist": "2026-11-29 15:51:56",
-      "city": "Mumbai",
-      "forecast_date_utc": "2026-12-02 11:00:00",
-      "imd_silam_forecast_aqi": "297",
-      "dominating_pollutant": "PM2_5",
-      "aqi_category_derived": "Poor"
-    }
-  ]
+  "upcoming_daily_forecasts": []
 }
