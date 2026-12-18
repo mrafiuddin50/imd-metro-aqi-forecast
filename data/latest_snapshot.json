@@ -2,34 +2,28 @@
   "note": "IMD SILAM model forecasts, not observed AQI. Categories are derived by this script from CPCB breakpoints.",
   "cities": {
     "Delhi": {
-      "status": "stale",
-      "newest_forecast_hour": "2026-12-02 11:00:00",
-      "message": "IMD's page has not been updated; data not saved"
+      "status": "failed",
+      "message": "page could not be downloaded"
     },
     "Mumbai": {
-      "status": "stale",
-      "newest_forecast_hour": "2026-12-02 11:00:00",
-      "message": "IMD's page has not been updated; data not saved"
+      "status": "failed",
+      "message": "page could not be downloaded"
     },
     "Hyderabad": {
-      "status": "stale",
-      "newest_forecast_hour": "2026-12-02 11:00:00",
-      "message": "IMD's page has not been updated; data not saved"
+      "status": "failed",
+      "message": "page could not be downloaded"
     },
     "Bengaluru": {
-      "status": "stale",
-      "newest_forecast_hour": "2024-12-31 20:00:00",
-      "message": "IMD's page has not been updated; data not saved"
+      "status": "failed",
+      "message": "page could not be downloaded"
     },
     "Kolkata": {
-      "status": "stale",
-      "newest_forecast_hour": "2026-12-02 11:00:00",
-      "message": "IMD's page has not been updated; data not saved"
+      "status": "failed",
+      "message": "page could not be downloaded"
     },
     "Chennai": {
-      "status": "stale",
-      "newest_forecast_hour": "2026-12-02 11:00:00",
-      "message": "IMD's page has not been updated; data not saved"
+      "status": "failed",
+      "message": "page could not be downloaded"
     }
   },
   "upcoming_daily_forecasts": []
